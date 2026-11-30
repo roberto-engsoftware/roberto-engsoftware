@@ -1,120 +1,102 @@
-<h1 align="center">Olá, eu sou o Roberto 👋</h1>
+<h1 align="center">Hi, I'm Roberto 👋</h1>
 
 <p align="center">
-  <b>Estagiário de QA 🧪 | Estudante de Engenharia de Software 💻 | Manaus, AM 🌎</b>
+  <b>QA Intern @ Instituto Venturus 🧪 | Software Engineering Student 💻 | Manaus, Brazil 🌎</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/QA-Manual%20%26%20Explorat%C3%B3rio-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Mobile-ADB%20%7C%20Maestro-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cypress-E2E-17202C?style=for-the-badge&logo=cypress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Playwright-Estudando-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+  <img src="https://img.shields.io/badge/QA-Manual%20%26%20Exploratory-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Mobile-Android%20%7C%20iOS%20%7C%20Smart%20TV-3DDC84?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Agent%20Testing-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cypress-E2E-17202C?style=for-the-badge&logo=cypress" />
+  <img src="https://img.shields.io/badge/Playwright-Learning-2EAD33?style=for-the-badge" />
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About me
 
-Sou estudante de **Engenharia de Software** e atuo como **Estagiário de Quality Assurance no Venturus**, garantindo a qualidade de aplicações mobile por meio de testes **manuais, exploratórios e de regressão**.
+I'm a Software Engineering student working as a **Quality Assurance Intern at Instituto Venturus**, where I test **Android, iOS and Smart TV applications**, including **AI agent products**, through manual, exploratory and regression testing.
 
-No dia a dia utilizo:
+Day to day, I use:
 
-- 🔍 **ADB** para análise de logs
-- 🤖 **Maestro** para automação inicial de fluxos
-- 📋 **Azure Test Plans** para gestão de cenários e bugs
+- 🔍 **ADB, Logcat and Android Studio** to investigate failures and deliver reproducible bug reports with log evidence
+- 📋 **Jira and Azure Test Plans** to manage test cases, test plans and the defect lifecycle
+- 🤖 **Maestro (YAML)** to build proofs of concept for mobile test automation
+- 🧠 **AI-assisted QA (Claude)**: custom skills that draft test cases and turn raw logs into structured bug reports, plus white-box analysis of the code behind features to pinpoint failing functions and derive targeted test scenarios
 
-Minha base técnica foi construída no suporte a sistemas críticos de saúde pública (**PEC** e **SALUX**), o que desenvolveu minha visão analítica, empatia pelo usuário e rigor na documentação de falhas.
+My technical background comes from supporting **public health systems (PEC and SALUX)** in primary healthcare units, which shaped my analytical mindset, empathy for the end user and attention to detail when documenting failures.
 
-Hoje, meu foco é a **modernização da automação de testes**, com testes de API e frameworks como **Playwright** e **Cypress**.
-
----
-
-## 🧰 Competências
-
-| Área | O que eu faço |
-|------|---------------|
-| 🧪 **Testes & QA** | Testes manuais, exploratórios, smoke, regressão e criação de mapas mentais |
-| 📱 **Mobile Testing** | ADB, Android Studio e automação básica com Maestro |
-| 🐞 **Gestão de Bugs** | Azure Test Plans (futuramente Jira), documentação detalhada e rastreabilidade |
-| 🌎 **Idiomas** | Inglês **B2/C1**: consumo documentações e cursos internacionais |
+Right now, my focus is moving from manual testing into **test automation**, with web, API and mobile automation on my roadmap.
 
 ---
 
-## 🚀 Projetos de QA
+## 🧰 Skills
 
-### ✅ QA Manual: SauceDemo E-commerce
-- Testes manuais em fluxo completo de e-commerce
-- **14 casos de teste** criados e executados (login, listagem, carrinho, checkout e logout)
-- **1 bug** identificado e documentado com severidade, prioridade e impacto ao usuário
-- Evidências registradas sistematicamente em cada cenário
-
-`Testes Manuais` `Casos de Teste` `Bug Report` `Testes Negativos` `Markdown`
-
-### ✅ FuelMap Manaus: Testes Funcionais
-- Testes em projeto web/mobile real de consulta de preços de combustíveis em Manaus
-- Validação de fluxos de login social simulado e redirecionamento OAuth
-- Testes complexos de busca (bairro, rua, posto, bandeira) e integração com Google Maps
-- Versionamento e controle de qualidade via Git/GitHub
-
-`Testes Funcionais` `Testes de Regressão` `React Native` `Git/GitHub`
-
-### ✅ Automação Web: Adopet com Cypress
-- Automação end-to-end completa baseada na aplicação Adopet
-- Validação estruturada de elementos de interface, navegação e fluxos completos com **Cypress + JavaScript**
-
-`Cypress` `Automação E2E` `JavaScript`
+| Area | What I do |
+|------|-----------|
+| 🧪 **Testing & QA** | Manual, exploratory, regression, integration and smoke testing; test case design and coverage mind maps |
+| 📱 **Mobile Testing** | Android, iOS and Smart TV; ADB, Logcat, Android Studio; Maestro PoCs |
+| 🤖 **AI Agent Testing** | Validating agent responses, task delegation between agents and tool calls in a multi-agent architecture |
+| 🐞 **Bug Management** | Jira and Azure Test Plans; reproducible bug reports with severity, priority and log evidence |
+| 🌎 **Languages** | Portuguese (native) · English (professional working proficiency) |
 
 ---
 
-## 💻 Projetos de Desenvolvimento
+## 🚀 QA Projects
 
-### ☕ BankServices: Java
-- Sistema bancário para prática de lógica e POO
-- Simulação de consulta de saldo, depósito e saque, com validações de regras de negócio (saldo insuficiente, valores inválidos)
+### ✅ [SauceDemo — Manual Testing of an E-commerce Flow](https://github.com/roberto-engsoftware/qa-saucedemo-ecommerce-tests)
+- **14 test cases** designed and executed: login, product listing, cart, checkout, required-field validation and logout
+- **1 bug found and documented**: the order completion step sent an authenticated user back to the login screen
+- Evidence recorded for every scenario, plus a final test report
 
-`Java` `POO` `Lógica de Programação`
+`Manual Testing` `Test Cases` `Bug Report` `Negative Testing`
 
----
+### ✅ [Adopet — E2E Test Automation with Cypress](https://github.com/roberto-engsoftware/adopet-cypress-tests)
+- End-to-end automation of the Adopet web application, built during Alura's Cypress course
+- Covers navigation, links, buttons and core UI flows with Cypress + JavaScript
 
-## 🛠️ Tecnologias & Ferramentas
+`Cypress` `E2E Automation` `JavaScript`
 
-**QA & Testes**
+### ✅ FuelMap Manaus — Functional Testing of a Mobile App
+- Functional testing of a React Native/Expo app that shows fuel prices in Manaus
+- Validated simulated social login, post-authentication redirect, search by neighborhood, street, gas station and brand, and the Google Maps "Get directions" integration
+- Changes versioned on a separate Git branch
 
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+`Functional Testing` `Mobile` `React Native` `Git/GitHub`
 
-**Linguagens**
+### ✅ [OrangeHRM — Functional Validation of the Login Flow](https://github.com/roberto-engsoftware/orangehrm-login-manual-tests)
+- My first QA project: test case design and execution for the login feature of the OrangeHRM Demo
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Ferramentas & Metodologias**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-Metodologias%20%C3%81geis-orange?style=flat-square)
+`Manual Testing` `Test Cases`
 
 ---
 
-## 📚 Atualmente estudando
+## 💻 Development Projects
 
-- 🎭 **Automação moderna:** transição para testes Web com **Playwright + TypeScript**
-- 🔌 **Testes de backend:** automação e validação de APIs REST com **Postman**
-- 🧱 **Engenharia de Software:** aprofundamento em POO (Java/TS) para aplicar **Page Object Model (POM)** na automação
+### ☕ [BankServices — Banking System in Java](https://github.com/roberto-engsoftware/BankServices)
+- Banking system to practice programming logic and object-oriented design
+- Balance inquiry, deposit and withdrawal with business rule validations (insufficient balance, invalid amounts)
+
+`Java` `OOP` `Programming Logic`
 
 ---
 
-## 🤝 Vamos conversar?
+## 📚 Currently learning
 
-⚡ Aberto a conexões, troca de conhecimento sobre **Qualidade de Software** e projetos **open-source**!
+- 🎭 **Playwright + TypeScript** for modern web test automation
+- 🔌 **API testing** with Postman/Newman
+- 🗄️ **SQL** for test data validation
+- 🧱 **Page Object Model**, applying OOP to keep automation suites maintainable
+- ⚙️ Next up: **Appium** and running tests in **CI pipelines**
 
-<p align="center">
-  <a href="www.linkedin.com/in/roberto-rodrigues-610025313">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+---
+
+## 🤝 Let's connect
+
+<p>
+  <a href="https://www.linkedin.com/in/roberto-rodrigues-qa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:roberto2006nascimento@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
+
+⚡ Open to connecting, exchanging knowledge about software quality and contributing to open-source projects!
